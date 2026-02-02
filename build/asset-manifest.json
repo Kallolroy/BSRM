@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/roll-management/static/css/main.046a6de3.css",
+    "main.js": "/roll-management/static/js/main.b28c484b.js",
+    "index.html": "/roll-management/index.html",
+    "main.046a6de3.css.map": "/roll-management/static/css/main.046a6de3.css.map",
+    "main.b28c484b.js.map": "/roll-management/static/js/main.b28c484b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.046a6de3.css",
+    "static/js/main.b28c484b.js"
+  ]
+}
