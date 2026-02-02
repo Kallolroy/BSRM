@@ -1,0 +1,261 @@
+{
+  "setNo": "MW-813",
+  "stand": "#18-H",
+  "topRollNo": "*512203052530",
+  "bottomRollNo": "*512203051630",
+  "manufacturer": "3T",
+  "rollBDMax": 381,
+  "workingDia": 56,
+  "collarDiaTop": 381,
+  "collarDiaBottom": 381,
+  "rollDiaMin": 325,
+  "topRollPrice": 327675.0,
+  "bottomRollPrice": 327675.0,
+  "totalPrice": 655350.0,
+  "noOfPass": 6,
+  "avgDressingAmount": 3,
+  "avgPassLife": 2000,
+  "costPerKg": 444.6,
+  "rollCostPerMmBarrelDia": 11702.7,
+  "section": "Identical",
+  "product": "RB_10",
+  "initialCollarDia": 381,
+  "templateNo": "111",
+  "barrelLength": 650,
+  "totalLength": 1570,
+  "rollWeightTop": 737,
+  "rollWeightBottom": 737,
+  "totalWeight": 1474,
+  "rollQuality": "HBHSS",
+  "hardness": "78~83",
+  "machiningChargeFirst": 7500,
+  "machiningChargeRegular": 5500,
+  "neckWeight": 155,
+  "consumptionPerMm": 26.32,
+  "dressingHistory": [
+    {
+      "dressingNo": 1,
+      "date": "2022-09-18",
+      "collarDia": 380,
+      "workingDia": 380,
+      "reduceDia": 1,
+      "resetWorkDia": 55,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2024-02-14", "dateTo": "2024-02-15", "productionMT": 3024, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2024-02-16", "dateTo": "2024-02-17", "productionMT": 2778, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2024-02-28", "dateTo": "2024-02-29", "productionMT": 2663, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2024-03-01", "dateTo": "2024-03-02", "productionMT": 3183, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2024-03-03", "dateTo": "2024-03-04", "productionMT": 1332, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 2,
+      "date": "2024-03-12",
+      "collarDia": 378.3,
+      "workingDia": 378.3,
+      "reduceDia": 1.7,
+      "resetWorkDia": 53.3,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2024-04-22", "dateTo": "2024-04-23", "productionMT": 2876, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2024-04-20", "dateTo": "2024-04-21", "productionMT": 2807, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2024-03-18", "dateTo": "2024-03-19", "productionMT": 2972, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2024-03-16", "dateTo": "2024-03-17", "productionMT": 1582, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": "2024-03-15", "dateTo": "2024-03-16", "productionMT": 2848, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 3,
+      "date": "2024-04-25",
+      "collarDia": 374.6,
+      "workingDia": 374.6,
+      "reduceDia": 3.7,
+      "resetWorkDia": 49.6,
+      "passes": [
+        { "passNo": 1, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 2, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 3, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2024-05-12", "dateTo": "2024-05-12", "productionMT": 455, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2024-05-10", "dateTo": "2024-05-11", "productionMT": 3446, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 4,
+      "date": "2024-05-25",
+      "collarDia": 372.6,
+      "workingDia": 372.6,
+      "reduceDia": 2,
+      "resetWorkDia": 47.6,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2024-06-26", "dateTo": "2024-06-27", "productionMT": 2090, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2024-06-25", "dateTo": "2024-06-25", "productionMT": 821, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2024-06-23", "dateTo": "2024-06-24", "productionMT": 2150, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 5,
+      "date": "2024-06-29",
+      "collarDia": 370.8,
+      "workingDia": 370.8,
+      "reduceDia": 1.8,
+      "resetWorkDia": 45.8,
+      "passes": [
+        { "passNo": 1, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 3, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 4, "dateFrom": null, "dateTo": null, "productionMT": 1835, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2024-07-01", "dateTo": "2024-07-02", "productionMT": 2051, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": "2024-06-30", "dateTo": "2024-07-01", "productionMT": 1619, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 6,
+      "date": "2024-07-04",
+      "collarDia": 369,
+      "workingDia": 369,
+      "reduceDia": 1.8,
+      "resetWorkDia": 44,
+      "passes": [
+        { "passNo": 1, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2024-08-03", "dateTo": "2024-08-06", "productionMT": 1976, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2024-08-07", "dateTo": "2024-08-08", "productionMT": 3359, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2024-08-09", "dateTo": "2024-08-09", "productionMT": 11889, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "Reject", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 7,
+      "date": "2024-08-17",
+      "collarDia": 366.5,
+      "workingDia": 366.5,
+      "reduceDia": 2.5,
+      "resetWorkDia": 41.5,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2024-10-18", "dateTo": "2024-10-19", "productionMT": 2721, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2024-10-17", "dateTo": "2024-10-17", "productionMT": 1349, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2024-09-18", "dateTo": "2024-09-19", "productionMT": 2788, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2024-09-16", "dateTo": "2024-09-17", "productionMT": 1751, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2024-09-14", "dateTo": "2024-09-15", "productionMT": 1965, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": "2024-09-12", "dateTo": "2024-09-13", "productionMT": 2769, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 8,
+      "date": "2024-10-25",
+      "collarDia": 363.8,
+      "workingDia": 363.8,
+      "reduceDia": 2.7,
+      "resetWorkDia": 38.8,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2024-11-12", "dateTo": "2024-11-13", "productionMT": 3027, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2024-11-14", "dateTo": "2024-11-16", "productionMT": 3215, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2024-12-01", "dateTo": "2024-12-02", "productionMT": 2085, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2024-12-03", "dateTo": "2024-12-03", "productionMT": 2012, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2024-12-06", "dateTo": "2024-12-07", "productionMT": 1538, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 9,
+      "date": "2024-12-21",
+      "collarDia": 360.4,
+      "workingDia": 360.4,
+      "reduceDia": 3.4,
+      "resetWorkDia": 35.4,
+      "passes": [
+        { "passNo": 1, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2024-12-22", "dateTo": "2024-12-23", "productionMT": 1757, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2024-12-23", "dateTo": "2024-12-23", "productionMT": 1459, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2025-01-10", "dateTo": "2025-01-11", "productionMT": 3046, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2025-01-12", "dateTo": "2025-01-13", "productionMT": 3369, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 10,
+      "date": "2025-10-29",
+      "collarDia": 358,
+      "workingDia": 358,
+      "reduceDia": 2.4,
+      "resetWorkDia": 33,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2025-02-03", "dateTo": "2025-02-04", "productionMT": 3278, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2025-02-04", "dateTo": "2025-02-05", "productionMT": 1800, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2025-02-22", "dateTo": "2025-02-23", "productionMT": 2161, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2025-03-08", "dateTo": "2025-03-11", "productionMT": 3264, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 11,
+      "date": "2025-03-29",
+      "collarDia": 356.4,
+      "workingDia": 356.4,
+      "reduceDia": 1.6,
+      "resetWorkDia": 31.4,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2025-06-09", "dateTo": "2025-06-10", "productionMT": 2265, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2025-06-05", "dateTo": "2025-06-06", "productionMT": 3032, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2025-05-21", "dateTo": "2025-05-21", "productionMT": 614, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2025-05-19", "dateTo": "2025-05-20", "productionMT": 2495, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2025-04-04", "dateTo": "2025-04-04", "productionMT": 1913, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": "2025-04-02", "dateTo": "2025-04-03", "productionMT": 2875, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 12,
+      "date": "2025-06-28",
+      "collarDia": 354.4,
+      "workingDia": 354.4,
+      "reduceDia": 2,
+      "resetWorkDia": 29.4,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2025-07-05", "dateTo": "2025-07-06", "productionMT": 2400, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2025-07-07", "dateTo": "2025-07-07", "productionMT": 467, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2025-08-10", "dateTo": "2025-08-11", "productionMT": 2343, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": "2025-08-12", "dateTo": "2025-08-12", "productionMT": 1106, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": "2025-08-13", "dateTo": "2025-08-13", "productionMT": 1369, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 13,
+      "date": "2025-08-28",
+      "collarDia": 352.4,
+      "workingDia": 352.4,
+      "reduceDia": 2,
+      "resetWorkDia": 27.4,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2025-09-17", "dateTo": "2025-09-19", "productionMT": 2918, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2025-10-12", "dateTo": "2025-10-13", "productionMT": 3269, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2025-10-14", "dateTo": "2025-10-15", "productionMT": 1266, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    },
+    {
+      "dressingNo": 14,
+      "date": "2025-11-04",
+      "collarDia": 349,
+      "workingDia": 349,
+      "reduceDia": 3.4,
+      "resetWorkDia": 24,
+      "passes": [
+        { "passNo": 1, "dateFrom": "2025-11-18", "dateTo": "2025-11-18", "productionMT": 1282, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 2, "dateFrom": "2025-11-19", "dateTo": "2025-11-20", "productionMT": 2103, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 3, "dateFrom": "2025-12-10", "dateTo": "2025-12-11", "productionMT": 2069, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 4, "dateFrom": "2025-12-12", "dateTo": "2025-12-12", "productionMT": 1786, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 5, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" },
+        { "passNo": 6, "dateFrom": null, "dateTo": null, "productionMT": 0, "product": "RB_10", "remarks": "", "incharge": "" }
+      ]
+    }
+  ]
+}

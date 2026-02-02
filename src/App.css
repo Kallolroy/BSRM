@@ -1,0 +1,394 @@
+.app-layout {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.app-header {
+  background: #ffffff;
+  padding: 0 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 48px;
+  line-height: 48px;
+}
+
+.app-header h1 {
+  color: #374151;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header-user {
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.app-content {
+  padding: 0;
+  margin-top: 0;
+  background: #f9fafb;
+}
+
+.ant-card-body {
+  padding: 5px !important;
+}
+
+.ant-tabs-content {
+  padding: 16px !important;
+}
+
+.ant-tabs-nav {
+  padding: 0 16px !important;
+  margin: 0 !important;
+}
+
+/* Sidebar Menu Styling */
+.ant-menu-item {
+  margin: 2px 12px !important;
+  height: 48px !important;
+  line-height: 48px !important;
+  border-radius: 0 !important;
+  color: #374151 !important;
+  font-weight: 400;
+  transition: all 0.2s ease;
+  padding-left: 16px !important;
+}
+
+.ant-menu-item-selected {
+  background-color: #d1fae5 !important;
+  color: #10b981 !important;
+  font-weight: 500;
+}
+
+.ant-menu-item:hover {
+  background-color: #f3f4f6 !important;
+  color: #10b981 !important;
+}
+
+.ant-menu-item-icon {
+  color: #6b7280 !important;
+  font-size: 16px !important;
+}
+
+.ant-menu-item-selected .ant-menu-item-icon {
+  color: #10b981 !important;
+}
+
+.ant-layout-sider {
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.03);
+}
+
+.ant-layout-sider-collapsed .ant-menu-item {
+  padding-left: 24px !important;
+}
+
+/* Submenu styling */
+.ant-menu-submenu-title {
+  height: 48px !important;
+  line-height: 48px !important;
+  margin: 2px 12px !important;
+  padding-left: 16px !important;
+  border-radius: 0 !important;
+}
+
+.ant-menu-submenu-arrow {
+  color: #6b7280 !important;
+}
+
+.ant-menu-submenu-selected > .ant-menu-submenu-title {
+  background-color: transparent !important;
+  color: #374151 !important;
+}
+
+.ant-menu-submenu-open > .ant-menu-submenu-title {
+  background-color: transparent !important;
+  color: #374151 !important;
+}
+
+.ant-menu-submenu-title:hover {
+  background-color: #f3f4f6 !important;
+  color: #10b981 !important;
+}
+
+/* Submenu items styling */
+.ant-menu-sub {
+  background: #f9fafb !important;
+}
+
+.ant-menu-sub .ant-menu-item {
+  height: 40px !important;
+  line-height: 40px !important;
+  margin: 0 !important;
+  padding-left: 56px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.ant-menu-sub .ant-menu-item-selected {
+  background-color: #d1fae5 !important;
+  color: #10b981 !important;
+}
+
+.ant-menu-sub .ant-menu-item:hover {
+  background-color: #e5e7eb !important;
+}
+
+.ant-menu-sub .ant-menu-item-icon {
+  margin-right: 10px !important;
+}
+
+.ant-layout-sider-trigger {
+  background: #10b981 !important;
+}
+
+.main-card {
+  min-height: calc(100vh - 150px);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.ant-tabs-tab {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.ant-tabs-tab:hover {
+  color: #10b981 !important;
+}
+
+/* Filter Section Styling */
+.filter-section {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+}
+
+.filter-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* Action Button Styling */
+.action-button-green {
+  background-color: #10b981 !important;
+  border-color: #10b981 !important;
+  color: white !important;
+  font-weight: 500;
+  border-radius: 0 !important;
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.action-button-green:hover {
+  background-color: #059669 !important;
+  border-color: #059669 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Table Row Hover Effect */
+.ant-table-tbody > tr:hover > td {
+  background: #f0fdf4 !important;
+}
+
+/* Table Styling - Normal Font Weight and Smaller Row Height */
+.ant-table-thead > tr > th {
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  padding: 10px 12px !important;
+}
+
+/* Roll Table Green Header */
+.roll-table .ant-table-thead > tr > th {
+  background-color: #10b981 !important;
+  color: white !important;
+  font-weight: 600 !important;
+  border-bottom: 2px solid #059669 !important;
+  border-radius: 0 !important;
+}
+
+.roll-table .ant-table-thead > tr > th:first-child {
+  border-top-left-radius: 0 !important;
+}
+
+.roll-table .ant-table-thead > tr > th:last-child {
+  border-top-right-radius: 0 !important;
+}
+
+.roll-table .ant-table-thead > tr > th::before {
+  display: none !important;
+}
+
+.roll-table .ant-table,
+.roll-table .ant-table-container,
+.roll-table .ant-table-content,
+.roll-table .ant-table-header {
+  border-radius: 0 !important;
+}
+
+.roll-table .ant-table-container {
+  border: 1px solid #d1d5db !important;
+}
+
+.ant-table-tbody > tr > td {
+  font-weight: 400 !important;
+  font-size: 13px !important;
+  padding: 4px 6px !important;
+}
+
+.ant-table-thead > tr > th {
+  padding: 6px 6px !important;
+}
+
+.ant-table-tbody > tr {
+  height: auto !important;
+}
+
+/* Input Focus Styling */
+.ant-input:focus,
+.ant-input-focused,
+.ant-select-focused .ant-select-selector {
+  border-color: #10b981 !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.1) !important;
+}
+
+.ant-input:hover,
+.ant-select:hover .ant-select-selector {
+  border-color: #10b981 !important;
+}
+
+/* Statistics Cards */
+.stats-card {
+  border-radius: 0;
+  border: 1px solid #d1d5db;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+  background: linear-gradient(to bottom, #ffffff 0%, #f9fafb 100%);
+}
+
+.stats-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Square corners for all components */
+.ant-card,
+.ant-modal-content,
+.ant-input,
+.ant-select-selector,
+.ant-btn,
+.ant-table,
+.ant-pagination-item,
+.ant-select-dropdown {
+  border-radius: 0 !important;
+}
+
+/* Reduce spacing in modal forms */
+.ant-modal .ant-form-item {
+  margin-bottom: 8px !important;
+}
+
+.ant-modal .ant-card {
+  margin-bottom: 8px !important;
+}
+
+.ant-modal .ant-card-head {
+  padding: 8px 12px !important;
+  min-height: auto !important;
+}
+
+.ant-modal .ant-card-body {
+  padding: 12px !important;
+}
+
+.ant-modal .ant-form-item-label > label {
+  height: auto !important;
+  font-size: 12px !important;
+}
+/* Calculated Fields Styling for New Modal */
+.ant-input[disabled].calculated-field {
+  background: #f0f5ff !important;
+  color: #1890ff !important;
+  font-weight: 600 !important;
+  border: 1px solid #91d5ff !important;
+  cursor: not-allowed;
+}
+
+.ant-input[disabled].calculated-field-success {
+  background: #f6ffed !important;
+  color: #52c41a !important;
+  font-weight: 700 !important;
+  border: 2px solid #b7eb8f !important;
+}
+
+.ant-input[disabled].calculated-field-highlight {
+  background: #e6f7ff !important;
+  color: #1890ff !important;
+  font-weight: 700 !important;
+  border: 2px solid #91d5ff !important;
+  font-size: 16px !important;
+}
+
+/* Section Cards in Modal */
+.ant-card.modal-section-card {
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+  margin-bottom: 16px;
+}
+
+.ant-card.modal-section-card .ant-card-head {
+  background: linear-gradient(to right, #f0f9ff, #ffffff) !important;
+  border-bottom: 2px solid #1890ff !important;
+}
+
+/* Responsive Grid for Modal */
+@media (max-width: 768px) {
+  .ant-modal {
+    max-width: 95vw !important;
+    margin: 10px auto !important;
+  }
+  
+  .ant-col {
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+  }
+}
+
+/* Tooltip Styling */
+.ant-tooltip-inner {
+  background-color: #1f2937 !important;
+  border-radius: 6px !important;
+  padding: 12px !important;
+}
+
+.ant-tooltip-arrow-content {
+  background-color: #1f2937 !important;
+}
